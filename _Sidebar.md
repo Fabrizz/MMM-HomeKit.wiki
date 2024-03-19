@@ -1,3 +1,3 @@
-# Sidebar
+## Sidebar
 - Other modules
 - HAP
